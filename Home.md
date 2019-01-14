@@ -29,8 +29,7 @@ Install the module with PowerShellGet directly from the Powershell Gallery, Pref
 # Run in a regular or administrative PowerShell prompt (Elevated).
 PS C:\> Install-Module -Name 'UniFiTooling' -Scope CurrentUser
 
-# Install the module for the All Users with PowerShellGet directly from the Powershell Gallery, Preferred method.
-# Run this in an administrative PowerShell prompt (Elevated).
+# Install the module for the All Users with PowerShellGet directly from the Powershell Gallery, Preferred method.# Run this in an administrative PowerShell prompt (Elevated).
 PS C:\> Install-Module -Name 'UniFiTooling' -Scope AllUsers
 ```
 <!-- ![](https://img.shields.io/powershellgallery/dt/UniFiTooling.svg) -->
