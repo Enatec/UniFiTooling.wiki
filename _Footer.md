@@ -1,2 +1,1 @@
-Copyright (c) 2019, [enabling Technology](http://www.enatec.io). All rights reserved.
-License: BSD 3-Clause "New" or "Revised" License. - [Online](https://github.com/jhochwald/UniFiTooling/raw/master/LICENSE)
+_Copyright &copy; 2019, [enabling Technology](http://www.enatec.io). All rights reserved._
