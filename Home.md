@@ -19,6 +19,7 @@ PowerShell 5.0, or later. Desktop or Core.
 ### Installation
 
 Install the module with PowerShellGet directly from the Powershell Gallery, Preferred method!
+
 [![Powershell Gallery](https://img.shields.io/powershellgallery/vpre/UniFiTooling.svg)](https://www.powershellgallery.com/packages/UniFiTooling/) [![Powershell Gallery](https://img.shields.io/powershellgallery/dt/UniFiTooling.svg)](https://www.powershellgallery.com/packages/UniFiTooling/)
 
 #### With PowerShellGet
