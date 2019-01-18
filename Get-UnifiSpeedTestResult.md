@@ -11,7 +11,7 @@ schema: 2.0.0
 # Get-UnifiSpeedTestResult
 
 ## SYNOPSIS
-Get the UniFi Security Gateway (USG) Speedtest results
+Get the UniFi Security Gateway (USG) Speed Test results
 
 ## SYNTAX
 
@@ -20,7 +20,7 @@ Get-UnifiSpeedTestResult [[-UnifiSite] <String>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Get the UniFi Security Gateway (USG) Speedtest results
+Get the UniFi Security Gateway (USG) Speed Test results
 
 ## EXAMPLES
 
@@ -29,21 +29,21 @@ Get the UniFi Security Gateway (USG) Speedtest results
 Get-UnifiSpeedTestResult
 ```
 
-Get the UniFi Security Gateway (USG) Speedtest results
+Get the UniFi Security Gateway (USG) Speed Test results
 
 ### EXAMPLE 2
 ```
 Get-UnifiSpeedTestResult | Select-Object -Property *
 ```
 
-Get the UniFi Security Gateway (USG) Speedtest results, returns all values
+Get the UniFi Security Gateway (USG) Speed Test results, returns all values
 
 ### EXAMPLE 3
 ```
 Get-UnifiSpeedTestResult -UnifiSite 'Contoso'
 ```
 
-Get the UniFi Security Gateway (USG) Speedtest results
+Get the UniFi Security Gateway (USG) Speed Test results
 
 ## PARAMETERS
 
@@ -87,4 +87,6 @@ TODO: Filtering
 [Invoke-UniFiApiLogin]()
 
 [Invoke-RestMethod]()
+
+[ConvertFrom-UnixTimeStamp]()
 
