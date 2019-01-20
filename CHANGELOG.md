@@ -11,10 +11,12 @@ Mainly a feature release with some bugfixes and refactoring.
 #### Added
 
   - `Get-UnifiSpeedTestResult` has now a -last parameter to get only the latest result
+  - `Invoke-UnifiAuthorizeGuest` - Authorize a client device via the API of the UniFi Controller
 
 - #### Changed
 
   - Refactored a lot of code.
+  - Change the Verbose output (Detailed connection details)
   - Change some links to the GitHub Wiki
 
 ### 1.0.8 - 2019-01-19
