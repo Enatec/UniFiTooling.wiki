@@ -27,17 +27,45 @@ Authorize a client device via the API of the Ubiquiti UniFi Controller
 
 ### EXAMPLE 1
 ```
-Invoke-UnifiAuthorizeGuest -mac
+Invoke-UnifiAuthorizeGuest -Mac '84:3a:4b:cd:88:2D'
 ```
 
-Get a List Networks via the API of the UniFi Controller
+Authorize a client device via the API of the UniFi Controller
 
 ### EXAMPLE 2
 ```
-Invoke-UnifiAuthorizeGuest -mac -UnifiSite 'Contoso'
+Invoke-UnifiAuthorizeGuest -Mac '84:3a:4b:cd:88:2D' -AccessPoint '788a2059c699'
 ```
 
-Get a List Networks on Site 'Contoso' via the API of the UniFi Controller
+Authorize a client device via the API of the UniFi Controller, it used the AccessPoint with the Mac address 78:8a:20:59:c6:99 directly for a faster authorization
+
+### EXAMPLE 3
+```
+Invoke-UnifiAuthorizeGuest -Mac '843a4bcd882D' -Minutes 180
+```
+
+Authorize a client device for 180 minutes via the API of the UniFi Controller
+
+### EXAMPLE 4
+```
+Invoke-UnifiAuthorizeGuest -Mac '843a4bcd882D' -Up 1024 -Down 2048
+```
+
+Authorize a client device with a restriction of 1024 kbit/s upload rate and 2048 kbit/s download rate via the API of the UniFi Controller
+
+### EXAMPLE 5
+```
+Invoke-UnifiAuthorizeGuest -Mac '843a4bcd882D' -Limit 102400
+```
+
+Authorize a client device with a limitation of  via 102400 megabytes of traffic (combined) the API of the UniFi Controller
+
+### EXAMPLE 6
+```
+Invoke-UnifiAuthorizeGuest '84-3a-4b-cd-88-2D' -UnifiSite 'Contoso'
+```
+
+Authorize a client device on site 'Contoso' via the API of the UniFi Controller (The function will normalize the MAC Address for us)
 
 ## PARAMETERS
 
