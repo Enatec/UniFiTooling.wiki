@@ -10,11 +10,10 @@ Mainly a feature release with some bugfixes and refactoring.
 
 #### Added
 
-- N.N.
+  - `Get-UnifiSpeedTestResult` has now a -last parameter to get only the latest result
 
 - #### Changed
 
-  - `Get-UnifiSpeedTestResult` has now a -last parameter to get only the latest result
   - Refactored a lot of code.
   - Change some links to the GitHub Wiki
 
