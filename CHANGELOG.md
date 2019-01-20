@@ -12,6 +12,7 @@ Mainly a feature release with some bugfixes and refactoring.
 
   - `Get-UnifiSpeedTestResult` has now a -last parameter to get only the latest result
   - `Invoke-UnifiAuthorizeGuest` - Authorize a client device via the API of the UniFi Controller
+  - `Invoke-UnifiUnauthorizeGuest` - Unauthorize a client device via the API of the UniFi Controller
 
 - #### Changed
 
