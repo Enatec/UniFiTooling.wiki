@@ -12,6 +12,12 @@ A feature release.
 
 - `CODEOWNERS` - Add GitHub code owners feature file
 
+- `Get-CallerPreference` - Add private meta function
+
+#### Changed
+
+- `Get-CallerPreference` - Implemented private meta function usage to all (public/private) functions
+
 #### Removed
 
 - `Get-HostsFile`
@@ -56,7 +62,7 @@ Mainly a feature release with some bugfixes and refactoring.
 
 - `Invoke-UnifiForgetClient` - Forget one or more client devices via the API of the UniFi Controller
 
-- #### Changed
+#### Changed
 
   - Refactored a lot of code.
   - Change the Verbose output (Detailed connection details)
