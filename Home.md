@@ -27,7 +27,7 @@ Beta version - Work still in progress.
 - Tested on:
   - *Windows 10, with PowerShell Desktop Version 5.1*
   - *Windows Server 2016, with PowerShell Desktop Version 5.1*
-  - *Windows 10, with PowerShell Core Version 6.1.1*
+  - *Windows 10, with PowerShell Core Version 6.1.2*
   - *macOS 10.14.3, with PowerShell Core Version 6.1.2*
   - *CentOS Linux release 7.6, with PowerShell Core Version 6.1.2*
 - Ubiquiti [UBNT SDN Controller](https://unifi-sdn.ui.com/), Version 5.9.32
