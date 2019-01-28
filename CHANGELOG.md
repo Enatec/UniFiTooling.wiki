@@ -10,6 +10,9 @@ A feature release.
 
 #### Added
 
+- `New-UnifiClientDevice` - Create a new user/client-device (unfinished beta)
+- `Set-UnifiClientDeviceName` - Add/modify/remove a client device name
+- `Set-UnifiClientDeviceNote` - Add/modify/remove a client-device note
 - `CODEOWNERS` - Add GitHub code owners feature file
 - `Get-CallerPreference` - Add private meta function
 
