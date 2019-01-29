@@ -6,21 +6,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
-- Get-CallerPreference - Add private meta function
-- CODEOWNERS - Add GitHub code owners feature file
-- Set-UnifiClientDeviceNote - Add/modify/remove a client-device note
-- Set-UnifiClientDeviceName - Add/modify/remove a client device name
-- New-UnifiClientDevice - Create a new user/client-device (unfinished beta)
+- `Get-CallerPreference` - Add private meta function
+- `CODEOWNERS` - Add GitHub code owners feature file
+- `Set-UnifiClientDeviceNote` - Add/modify/remove a client-device note
+- `Set-UnifiClientDeviceName` - Add/modify/remove a client device name
+- `New-UnifiClientDevice` - Create a new user/client-device (unfinished beta)
 
 ### Changed
-- Get-CallerPreference - Implemented private meta function usage to all (public/private) functions
+- `Get-CallerPreference` - Implemented private meta function usage to all (public/private) functions
 
 ### Deprecated
 
 ### Removed
-- Get-HostsFile should never be a part of this module. I just use them for some internal tests.
-- Add-HostsEntry should never be a part of this module. I just use them for some internal tests.
-- Get-HostsFile should never be a part of this module. I just use them for some internal tests.
+- `Get-HostsFile` should never be a part of this module. I just use them for some internal tests.
+- `Add-HostsEntry` should never be a part of this module. I just use them for some internal tests.
+- `Get-HostsFile` should never be a part of this module. I just use them for some internal tests.
 
 ### Fixed
 
@@ -28,19 +28,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.10] - 2019-01-23
 ### Deprecated
-- Get-HostsFile should never be a part of this module. I just use them for some internal tests.
-- Get-HostsFile should never be a part of this module. I just use them for some internal tests.
-- Get-HostsFile should never be a part of this module. I just use them for some internal tests.
+- `Get-HostsFile` should never be a part of this module. I just use them for some internal tests.
+- `Get-HostsFile` should never be a part of this module. I just use them for some internal tests.
+- `Get-HostsFile` should never be a part of this module. I just use them for some internal tests.
 
 ## [1.0.9] - 2019-01-20
 ### Added
-- Invoke-UnifiForgetClient - Forget one or more client devices via the API of the UniFi Controller
-- Invoke-UnifiUnblockClient - Unblock a client device via the API of the UniFi Controller
-- Invoke-UnifiBlockClient - Block a client device via the API of the UniFi Controller
-- Invoke-UnifiReconnectClient - Reconnect a client device via the API of the UniFi Controller
-- Invoke-UnifiUnauthorizeGuest - Unauthorize a client device via the API of the UniFi Controller
-- Invoke-UnifiAuthorizeGuest - Authorize a client device via the API of the UniFi Controller
-- Get-UnifiSpeedTestResult has now a -last parameter to get only the latest result
+- `Invoke-UnifiForgetClient` - Forget one or more client devices via the API of the UniFi Controller
+- `Invoke-UnifiUnblockClient` - Unblock a client device via the API of the UniFi Controller
+- `Invoke-UnifiBlockClient` - Block a client device via the API of the UniFi Controller
+- `Invoke-UnifiReconnectClient` - Reconnect a client device via the API of the UniFi Controller
+- `Invoke-UnifiUnauthorizeGuest` - Unauthorize a client device via the API of the UniFi Controller
+- `Invoke-UnifiAuthorizeGuest` - Authorize a client device via the API of the UniFi Controller
+- `Get-UnifiSpeedTestResult` has now a -last parameter to get only the latest result
 
 ### Changed
 - Change some links to the GitHub Wiki
@@ -49,57 +49,57 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.8] - 2019-01-19
 ### Added
-- Get-UnifiSpeedTestResult - Get the UniFi Security Gateway (USG) Speed Test results
-- Add-HostsEntry - Add a single Hosts Entry to the HOSTS File (Helper)
-- Remove-HostsEntry - Removes a single Hosts Entry from the HOSTS File (Helper)
-- Get-HostsFile - Print the HOSTS File in a more clean format (Helper)
-- ConvertFrom-UnixTimeStamp - Converts a Timestamp (Epochdate) into Datetime (Helper)
-- ConvertTo-UnixTimeStamp - ConvertTo-UnixTimeStamp (Helper)
-- Get-UniFiIsAlive - Use a simple API call to see if the session is alive (internal not exported function)
+- `Get-UnifiSpeedTestResult` - Get the UniFi Security Gateway (USG) Speed Test results
+- `Add-HostsEntry` - Add a single Hosts Entry to the HOSTS File (Helper)
+- `Remove-HostsEntry` - Removes a single Hosts Entry from the HOSTS File (Helper)
+- `Get-HostsFile` - Print the HOSTS File in a more clean format (Helper)
+- `ConvertFrom-UnixTimeStamp` - Converts a Timestamp (Epochdate) into Datetime (Helper)
+- `ConvertTo-UnixTimeStamp` - ConvertTo-UnixTimeStamp (Helper)
+- `Get-UniFiIsAlive` - Use a simple API call to see if the session is alive (internal not exported function)
 
 ### Changed
 - Refactored some of the code that handles all errors.
 - All commands now use Get-UniFiIsAlive internally. That should make it easier for new users.
-- Get-UnifiSpeedTestResult has now filtering and returns values human readable
+- `Get-UnifiSpeedTestResult` has now filtering and returns values human readable
 
 ## [1.0.7] - 2019-01-14
 ### Added
-- Add License.md, a Markdown version of LICENSE
+- Add `License.md`, a Markdown version of `LICENSE`
 - Editor Config
 - Git Attributes File
-- Get-UnifiFirewallGroupDetails -Related to #10
+- `Get-UnifiFirewallGroupDetails` - Related to #10
 
 ### Changed
-- Moved Get-UnifiFirewallGroupBody from Public to Private (No longer exported as command)
+- Moved `Get-UnifiFirewallGroupBody` from Public to Private (No longer exported as command)
 - Add -name parameter to Get-UnifiNetworkDetails - Related to #9
-- Get-UnifiNetworkDetails: For the parameter -UnifiNetworkName an ID (
+- `Get-UnifiNetworkDetails`: For the parameter `-UnifiNetworkName` an ID (
 etwork_id) must be used, necessary to make it a non breaking change
-- Get-UnifiNetworkDetails: -UnifiNetworkName is now a legacy alias, necessary to make it a non breaking change
-- Add -Id parameter to Get-UnifiNetworkDetails. This replaced the -UnifiNetworkName parameter - Related to #9
-- Add Multi valued inputs to Get-UnifiNetworkDetails
+- `Get-UnifiNetworkDetails`: `-UnifiNetworkName` is now a legacy alias, necessary to make it a non breaking change
+- Add `-Id` parameter to `Get-UnifiNetworkDetails`. This replaced the `-UnifiNetworkName` parameter - Related to #9
+- Add Multi valued inputs to `Get-UnifiNetworkDetails`
 - Git Ignore extended
 - Markdown Documents tweaked (Header)
 
 ### Fixed
-- Found the following issue: Even if an obejct is not found (e.g. network) the UniFi API returns OK (200) with null bytes in Data. That is OK, but we need a workaround. Added the Workaround to Get-UnifiFirewallGroupDetails and Get-UnifiNetworkDetails for testing.
+- Found the following issue: Even if an obejct is not found (e.g. network) the UniFi API returns OK (200) with null bytes in Data. That is OK, but we need a workaround. Added the Workaround to `Get-UnifiFirewallGroupDetails` and `Get-UnifiNetworkDetails` for testing.
 - Position numbers corrected (Now starts with 0 instead off 1)
 
 ## [1.0.6] - 2019-01-13
 ### Added
-- New function New-UniFiConfig - #1
-- CHANGELOG.md (this file) is back
-- Set $ProgressPreference to 'SilentlyContinue' - #7
+- New function `New-UniFiConfig` - #1
+- `CHANGELOG.md` (this file) is back
+- Set `$ProgressPreference` to '`SilentlyContinue`' - #7
 
 ## [1.0.5] - 2019-01-12
 ### Changed
-- Invoke-UniFiCidrWorkaround now has the parameter -6 to handle IPv6 CIDR data - #5
-- Describe the config.json handling #2
+- `Invoke-UniFiCidrWorkaround` now has the parameter `-6` to handle IPv6 CIDR data - #5
+- Describe the `config.json` handling #2
 - Changed the Build System - #3
 - Samples optimized
 - Tweak the build system
 
 ### Removed
-- Invoke-UniFiCidrWorkaroundV6 is now part of Invoke-UniFiCidrWorkaround - #5
+- `Invoke-UniFiCidrWorkaroundV6` is now part of `Invoke-UniFiCidrWorkaround` - #5
 
 ## [1.0.4] - 2019-01-08
 ### Changed
@@ -108,8 +108,8 @@ etwork_id) must be used, necessary to make it a non breaking change
 
 ## [1.0.3] - 2019-01-07
 ### Added
-- Sample: UpdateUniFiVpnPeerIP - Update a VPN PeerIp for a given UniFi Network (IPSec VPN with dynamic IP)
-- Sample: UpdateUniFiWithLatestExchangeOnlineEndpoints - Update existing UniFi Firewall Groups with the latest Exchange Online Endpoints.
+- Sample: `UpdateUniFiVpnPeerIP` - Update a VPN PeerIp for a given UniFi Network (IPSec VPN with dynamic IP)
+- Sample: `UpdateUniFiWithLatestExchangeOnlineEndpoints` - Update existing UniFi Firewall Groups with the latest Exchange Online Endpoints.
 
 ### Fixed
 - Debug output removed
@@ -120,13 +120,13 @@ etwork_id) must be used, necessary to make it a non breaking change
 
 ## [1.0.1] - 2019-01-07
 ### Added
-- Invoke-UniFiCidrWorkaround for CIDR handling
-- Invoke-UniFiCidrWorkaroundV6 for CIDR handling
+- `Invoke-UniFiCidrWorkaround` for CIDR handling
+- `Invoke-UniFiCidrWorkaroundV6` for CIDR handling
 
 ## [1.0.0] - 2019-01-01
 ### Added
-- config.json instead of hardcoded configuration
-- SYNOPSIS for all functions
+- `config.json` instead of hardcoded configuration
+- `SYNOPSIS` for all functions
 - XML/MAML Documentation
 - Samples
 
@@ -142,8 +142,8 @@ etwork_id) must be used, necessary to make it a non breaking change
 - Controller Parameter (URI) in the Header of the PS1 File
 
 ### Changed
-- Migrated Invoke-UBNTApiLogin and Invoke-UBNTApiLogout from Invoke-WebRequest to Invoke-RestMethod
-- Better Session handling for Invoke-UBNTApiRequest
+- Migrated `Invoke-UBNTApiLogin` and `Invoke-UBNTApiLogout` from `Invoke-WebRequest` to `Invoke-RestMethod`
+- Better Session handling for `Invoke-UBNTApiRequest`
 
 ## [0.8.0] - 2019-01-01
 ### Security
@@ -175,9 +175,9 @@ etwork_id) must be used, necessary to make it a non breaking change
 
 ## [0.1.0] - 2019-01-01
 ### Added
-- Invoke-UBNTApiLogout - With harcoded Controller info
-- Invoke-UBNTApiRequest - Universal Invoke-RestMethod wrapper, tweaked for UBNT Equipment
-- Invoke-UBNTApiLogin - With harcoded credentials and Controller info
+- `Invoke-UBNTApiLogout` - With harcoded Controller info
+- `Invoke-UBNTApiRequest` - Universal Invoke-RestMethod wrapper, tweaked for UBNT Equipment
+- `Invoke-UBNTApiLogin` - With harcoded credentials and Controller info
 
 [Unreleased]: https://github.com/Enatec/UniFiTooling/compare/v1.0.10..HEAD
 [1.0.10]: https://github.com/Enatec/UniFiTooling/compare/v1.0.9..v1.0.10
