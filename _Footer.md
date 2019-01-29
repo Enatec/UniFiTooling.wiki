@@ -1,1 +1,0 @@
-_Copyright &copy; 2019, [enabling Technology](http://www.enatec.io). All rights reserved._

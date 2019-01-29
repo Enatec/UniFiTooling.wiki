@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
+- `ConvertTo-UniFiValidMacAddress` - Helper to check and make sure we have the right format (private function)
 - `Get-CallerPreference` - Add private meta function
 - `CODEOWNERS` - Add GitHub code owners feature file
 - `Set-UnifiClientDeviceNote` - Add/modify/remove a client-device note
@@ -13,6 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `New-UnifiClientDevice` - Create a new user/client-device (unfinished beta)
 
 ### Changed
+- `New-UnifiClientDevice` now use `ConvertTo-UniFiValidMacAddress` to check and make sure we have the right format
+- `Invoke-UnifiUnblockClient` now use `ConvertTo-UniFiValidMacAddress` to check and make sure we have the right format
+- `Invoke-UnifiUnauthorizeGuest` now use `ConvertTo-UniFiValidMacAddress` to check and make sure we have the right format
+- `Invoke-UnifiReconnectClient` now use `ConvertTo-UniFiValidMacAddress` to check and make sure we have the right format
+- `Invoke-UnifiForgetClient` now use `ConvertTo-UniFiValidMacAddress` to check and make sure we have the right format
+- `Invoke-UnifiBlockClient` now use `ConvertTo-UniFiValidMacAddress` to check and make sure we have the right format
+- `Invoke-UnifiAuthorizeGuest` now use `ConvertTo-UniFiValidMacAddress` to check and make sure we have the right format
 - `Get-CallerPreference` - Implemented private meta function usage to all (public/private) functions
 
 ### Deprecated
