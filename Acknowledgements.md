@@ -31,6 +31,7 @@ This project is based on the idea of the [PHP API client class](https://github.c
 ## Services
 
 - [GitHub](https://github.com) - Well you see it :-)
+- [Microsoft Teams](https://products.office.com/en-us/microsoft-teams/group-chat-software) - Team Collaboration and notification
 
 ## Style and Guide
 
